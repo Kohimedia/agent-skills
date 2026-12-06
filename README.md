@@ -23,7 +23,23 @@ Each repo follows the Agent Skills standard and contains `SKILL.md` at the root.
 
 ## Skills
 
-No skills are published yet. This catalog is updated as repos go live.
+### GTM strategy and research
+
+| Skill | What it does |
+|---|---|
+| [icp-builder](https://github.com/Kohimedia/icp-builder) | Builds a commercially actionable ICP for Malaysian B2B teams: segment ranking, buying committee, triggers, and disqualifiers. |
+
+### Outbound and sales
+
+| Skill | What it does |
+|---|---|
+| [whatsapp-sales-scripts](https://github.com/Kohimedia/whatsapp-sales-scripts) | Writes short, consent-first WhatsApp sales conversation flows in BM and English for Malaysian businesses selling through chat. |
+
+### CRM and revenue operations
+
+| Skill | What it does |
+|---|---|
+| [weekly-gtm-report-card](https://github.com/Kohimedia/weekly-gtm-report-card) | Turns your weekly GTM sync into one consistent report card: headline, funnel, changes, drivers, risks, and actions. |
 
 ## What is an Agent Skill?
 
