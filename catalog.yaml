@@ -9,6 +9,22 @@ skills:
   url: https://github.com/Kohimedia/icp-builder
   version: 1.0.0
   status: published
+- id: account-research-brief
+  name: Account Research Brief
+  category: gtm-strategy
+  summary: One-page, sourced pre-contact account brief for Malaysian B2B reps, separating public fact
+    from inference and unknown.
+  url: https://github.com/Kohimedia/account-research-brief
+  version: 1.0.0
+  status: published
+- id: cold-email-sequence
+  name: Cold Email Sequence
+  category: outbound-sales
+  summary: Writes a three-email cold outreach sequence with personalisation fields for Malaysian B2B teams,
+    in BM and English.
+  url: https://github.com/Kohimedia/cold-email-sequence
+  version: 1.0.0
+  status: published
 - id: whatsapp-sales-scripts
   name: WhatsApp Sales Scripts
   category: outbound-sales
@@ -17,11 +33,121 @@ skills:
   url: https://github.com/Kohimedia/whatsapp-sales-scripts
   version: 1.0.0
   status: published
+- id: crm-data-cleanup
+  name: CRM Data Cleanup
+  category: crm-revenue-ops
+  summary: 'One-off, reversible CRM cleanup for Malaysian teams: merge duplicates, standardise values,
+    fix ownership gaps, with a human-approved change log.'
+  url: https://github.com/Kohimedia/crm-data-cleanup
+  version: 1.0.0
+  status: published
 - id: weekly-gtm-report-card
   name: Weekly GTM Report Card
   category: crm-revenue-ops
   summary: 'Turns your weekly GTM sync into one consistent report card: headline, funnel, changes, drivers,
     risks, and actions.'
   url: https://github.com/Kohimedia/weekly-gtm-report-card
+  version: 1.0.0
+  status: published
+- id: bm-content-localiser
+  name: BM Content Localiser
+  category: content-marketing
+  summary: Adapts existing copy into natural Malaysian business BM or clean English, preserving claims
+    and intent with a glossary and change log.
+  url: https://github.com/Kohimedia/bm-content-localiser
+  version: 1.0.0
+  status: published
+- id: automation-opportunity-mapper
+  name: Automation Opportunity Mapper
+  category: ai-automation
+  summary: Ranks automation opportunities for Malaysian SMEs by value, cost, and risk so the first automation
+    pays back fastest.
+  url: https://github.com/Kohimedia/automation-opportunity-mapper
+  version: 1.0.0
+  status: published
+- id: buyer-language-miner
+  name: Buyer Language Miner
+  category: gtm-strategy
+  summary: Mines buyer phrases, objections, and trigger words from your own notes into a tagged, traceable
+    phrase bank.
+  url: https://github.com/Kohimedia/buyer-language-miner
+  version: 1.0.0
+  status: published
+- id: competitor-positioning-map
+  name: Competitor Positioning Map
+  category: gtm-strategy
+  summary: Map competitors on buyer-relevant dimensions and choose a defensible position, separating claims
+    from evidence.
+  url: https://github.com/Kohimedia/competitor-positioning-map
+  version: 1.0.0
+  status: published
+- id: discovery-call-prep
+  name: Discovery Call Prep
+  category: outbound-sales
+  summary: Turns a booked discovery call into a short brief with agenda, labelled assumptions, and questions
+    for Malaysian sellers.
+  url: https://github.com/Kohimedia/discovery-call-prep
+  version: 1.0.0
+  status: published
+- id: call-notes-to-crm
+  name: Call Notes to CRM
+  category: crm-revenue-ops
+  summary: Turns raw post-call notes or transcripts into a structured CRM update draft with fields, next
+    step, task, and redaction flags.
+  url: https://github.com/Kohimedia/call-notes-to-crm
+  version: 1.0.0
+  status: published
+- id: case-study-builder
+  name: Case Study Builder
+  category: content-marketing
+  summary: Builds evidence-based case studies from real client engagements, with consent and verified
+    figures as gates.
+  url: https://github.com/Kohimedia/case-study-builder
+  version: 1.0.0
+  status: published
+- id: accessibility-review
+  name: Accessibility Review
+  category: web-app-delivery
+  summary: WCAG 2.2 based accessibility review that lists prioritised barriers with success criteria,
+    evidence, and remediation for Malaysian teams.
+  url: https://github.com/Kohimedia/accessibility-review
+  version: 1.0.0
+  status: published
+- id: ai-agent-spec
+  name: AI Agent Spec
+  category: ai-automation
+  summary: Spec an LLM agent's job, tools, autonomy, guardrails, and human approval points before build.
+  url: https://github.com/Kohimedia/ai-agent-spec
+  version: 1.0.0
+  status: published
+- id: ai-eval-set-builder
+  name: AI Eval Set Builder
+  category: ai-automation
+  summary: Builds small, reviewable eval sets for AI agents and workflows before launch.
+  url: https://github.com/Kohimedia/ai-eval-set-builder
+  version: 1.0.0
+  status: published
+- id: cross-border-transfer-check
+  name: Cross-Border Transfer Check
+  category: my-compliance
+  summary: A checklist that maps cross-border personal data transfers for Malaysian businesses, covering
+    what moves, where, to whom, why, and safeguards.
+  url: https://github.com/Kohimedia/cross-border-transfer-check
+  version: 1.0.0
+  status: published
+- id: e-invoice-readiness
+  name: e-Invoice Readiness
+  category: my-compliance
+  summary: Readiness checklist that maps invoicing flow, checks master data, systems, and recordkeeping,
+    and scores e-Invoice gaps for Malaysian businesses.
+  url: https://github.com/Kohimedia/e-invoice-readiness
+  version: 1.0.0
+  status: published
+- id: client-onboarding-checklist
+  name: Client Onboarding Checklist
+  category: agency-client-delivery
+  summary: 'Structured client onboarding checklist for Malaysian agencies: handoff, kickoff, roles, access,
+    metrics, 30/60/90 plan, risk log, and billing.'
+  url: https://github.com/Kohimedia/client-onboarding-checklist
   version: 1.0.0
   status: published
