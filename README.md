@@ -52,6 +52,7 @@ Each repo follows the Agent Skills standard and contains `SKILL.md` at the root.
 | [competitor-positioning-map](https://github.com/Kohimedia/competitor-positioning-map) | Map competitors on buyer-relevant dimensions and choose a defensible position, separating claims from evidence. |
 | [gtm-systems-audit](https://github.com/Kohimedia/gtm-systems-audit) | One-off GTM systems audit that finds where leads fall through and returns a prioritised fix list for Malaysian B2B teams. |
 | [malaysia-market-entry-brief](https://github.com/Kohimedia/malaysia-market-entry-brief) | Go/no-go and route-to-market brief for entering Malaysia or a new Malaysian segment, grounded in official sources. |
+| [kohi-gtm-starter](https://github.com/Kohimedia/kohi-gtm-starter) | Founder-led go-to-market starter for the first 100 customers; discovery and sales queues, warm introductions, founder-reviewed outreach drafts, follow-up tracking, morning queues, and weekly reviews. |
 
 ### Outbound and sales
 

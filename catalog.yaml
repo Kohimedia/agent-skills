@@ -389,3 +389,11 @@ skills:
   url: https://github.com/Kohimedia/retainer-pricing-calculator
   version: 1.0.0
   status: published
+- id: kohi-gtm-starter
+  name: Kohi GTM Starter
+  category: gtm-strategy
+  summary: Founder-led go-to-market starter for the first 100 customers; discovery and sales queues, warm
+    introductions, founder-reviewed outreach drafts, follow-up tracking, morning queues, and weekly reviews.
+  url: https://github.com/Kohimedia/kohi-gtm-starter
+  version: 1.0.0
+  status: published
