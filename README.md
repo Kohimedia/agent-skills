@@ -98,20 +98,26 @@ Each repo follows the Agent Skills standard and contains `SKILL.md` at the root.
 | [accessibility-review](https://github.com/Kohimedia/accessibility-review) | WCAG 2.2 based accessibility review that lists prioritised barriers with success criteria, evidence, and remediation for Malaysian teams. |
 | [web-performance-review](https://github.com/Kohimedia/web-performance-review) | Diagnoses why a site is slow using Core Web Vitals concepts and produces a prioritised cause list with evidence and fixes. |
 | [mobile-app-prd](https://github.com/Kohimedia/mobile-app-prd) | Turns a vague app idea into a buildable, testable PRD with identified requirements and acceptance signals for Malaysian teams. |
+| [launch-checklist](https://github.com/Kohimedia/launch-checklist) | Release gate and first-24-hours checklist for Malaysian teams launching a website, app, or major feature. |
 
 ### AI automation
 
 | Skill | What it does |
 |---|---|
 | [automation-opportunity-mapper](https://github.com/Kohimedia/automation-opportunity-mapper) | Ranks automation opportunities for Malaysian SMEs by value, cost, and risk so the first automation pays back fastest. |
+| [n8n-workflow-spec](https://github.com/Kohimedia/n8n-workflow-spec) | Turns a chosen deterministic process into a reviewable n8n build spec with triggers, data contracts, approvals, and failure handling. |
 | [ai-agent-spec](https://github.com/Kohimedia/ai-agent-spec) | Spec an LLM agent's job, tools, autonomy, guardrails, and human approval points before build. |
+| [rag-knowledge-base-builder](https://github.com/Kohimedia/rag-knowledge-base-builder) | Designs the knowledge layer for a RAG assistant: corpus, access rules, chunks, citations, freshness, and refusal. |
 | [ai-eval-set-builder](https://github.com/Kohimedia/ai-eval-set-builder) | Builds small, reviewable eval sets for AI agents and workflows before launch. |
+| [workflow-monitoring-runbook](https://github.com/Kohimedia/workflow-monitoring-runbook) | Operating runbook for live workflows and agents: monitoring, alerts, first response, kill switch, and rollback. |
 
 ### Malaysia compliance
 
 | Skill | What it does |
 |---|---|
 | [pdpa-outreach-check](https://github.com/Kohimedia/pdpa-outreach-check) | Preventive PDPA review of outreach contact data: origin, notice, opt-out, retention, and vendors, with a risk checklist. |
+| [pdpa-breach-response](https://github.com/Kohimedia/pdpa-breach-response) | Calm, structured triage for suspected personal data breaches in Malaysian organisations, from containment to notification questions. |
+| [processor-agreement-checklist](https://github.com/Kohimedia/processor-agreement-checklist) | Clause checklist that marks expected data processor contract terms present, unclear, or missing and turns gaps into questions for a lawyer. |
 | [cross-border-transfer-check](https://github.com/Kohimedia/cross-border-transfer-check) | A checklist that maps cross-border personal data transfers for Malaysian businesses, covering what moves, where, to whom, why, and safeguards. |
 | [e-invoice-readiness](https://github.com/Kohimedia/e-invoice-readiness) | Readiness checklist that maps invoicing flow, checks master data, systems, and recordkeeping, and scores e-Invoice gaps for Malaysian businesses. |
 
@@ -119,7 +125,11 @@ Each repo follows the Agent Skills standard and contains `SKILL.md` at the root.
 
 | Skill | What it does |
 |---|---|
+| [project-scope-and-sow](https://github.com/Kohimedia/project-scope-and-sow) | Draft a written scope of work for Malaysian agencies: deliverables, standards, timelines, client inputs, and exclusions. |
 | [client-onboarding-checklist](https://github.com/Kohimedia/client-onboarding-checklist) | Structured client onboarding checklist for Malaysian agencies: handoff, kickoff, roles, access, metrics, 30/60/90 plan, risk log, and billing. |
+| [monthly-client-report](https://github.com/Kohimedia/monthly-client-report) | Turns a month of retainer work into a short, honest client-facing report: delivered, results, risks, decisions, next month. |
+| [partner-program-designer](https://github.com/Kohimedia/partner-program-designer) | Designs referral, reseller, affiliate, and alliance partner programs for Malaysian agencies and software firms. |
+| [retainer-pricing-calculator](https://github.com/Kohimedia/retainer-pricing-calculator) | Cost-plus retainer pricing in RM with visible labour, overhead, margin, and scenarios for Malaysian agencies. |
 
 ## What is an Agent Skill?
 

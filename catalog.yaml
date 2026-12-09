@@ -1,5 +1,5 @@
 org: Kohimedia
-updated_at: '2026-12-08'
+updated_at: '2026-12-09'
 skills:
 - id: icp-builder
   name: ICP Builder
@@ -271,6 +271,22 @@ skills:
   url: https://github.com/Kohimedia/mobile-app-prd
   version: 1.0.0
   status: published
+- id: launch-checklist
+  name: Launch Checklist
+  category: web-app-delivery
+  summary: Release gate and first-24-hours checklist for Malaysian teams launching a website, app, or
+    major feature.
+  url: https://github.com/Kohimedia/launch-checklist
+  version: 1.0.0
+  status: published
+- id: n8n-workflow-spec
+  name: n8n Workflow Spec
+  category: ai-automation
+  summary: Turns a chosen deterministic process into a reviewable n8n build spec with triggers, data contracts,
+    approvals, and failure handling.
+  url: https://github.com/Kohimedia/n8n-workflow-spec
+  version: 1.0.0
+  status: published
 - id: ai-agent-spec
   name: AI Agent Spec
   category: ai-automation
@@ -278,11 +294,43 @@ skills:
   url: https://github.com/Kohimedia/ai-agent-spec
   version: 1.0.0
   status: published
+- id: rag-knowledge-base-builder
+  name: RAG Knowledge Base Builder
+  category: ai-automation
+  summary: 'Designs the knowledge layer for a RAG assistant: corpus, access rules, chunks, citations,
+    freshness, and refusal.'
+  url: https://github.com/Kohimedia/rag-knowledge-base-builder
+  version: 1.0.0
+  status: published
 - id: ai-eval-set-builder
   name: AI Eval Set Builder
   category: ai-automation
   summary: Builds small, reviewable eval sets for AI agents and workflows before launch.
   url: https://github.com/Kohimedia/ai-eval-set-builder
+  version: 1.0.0
+  status: published
+- id: workflow-monitoring-runbook
+  name: Workflow Monitoring Runbook
+  category: ai-automation
+  summary: 'Operating runbook for live workflows and agents: monitoring, alerts, first response, kill
+    switch, and rollback.'
+  url: https://github.com/Kohimedia/workflow-monitoring-runbook
+  version: 1.0.0
+  status: published
+- id: pdpa-breach-response
+  name: PDPA Breach Response
+  category: my-compliance
+  summary: Calm, structured triage for suspected personal data breaches in Malaysian organisations, from
+    containment to notification questions.
+  url: https://github.com/Kohimedia/pdpa-breach-response
+  version: 1.0.0
+  status: published
+- id: processor-agreement-checklist
+  name: Processor Agreement Checklist
+  category: my-compliance
+  summary: Clause checklist that marks expected data processor contract terms present, unclear, or missing
+    and turns gaps into questions for a lawyer.
+  url: https://github.com/Kohimedia/processor-agreement-checklist
   version: 1.0.0
   status: published
 - id: cross-border-transfer-check
@@ -301,11 +349,43 @@ skills:
   url: https://github.com/Kohimedia/e-invoice-readiness
   version: 1.0.0
   status: published
+- id: project-scope-and-sow
+  name: Project Scope and SOW
+  category: agency-client-delivery
+  summary: 'Draft a written scope of work for Malaysian agencies: deliverables, standards, timelines,
+    client inputs, and exclusions.'
+  url: https://github.com/Kohimedia/project-scope-and-sow
+  version: 1.0.0
+  status: published
 - id: client-onboarding-checklist
   name: Client Onboarding Checklist
   category: agency-client-delivery
   summary: 'Structured client onboarding checklist for Malaysian agencies: handoff, kickoff, roles, access,
     metrics, 30/60/90 plan, risk log, and billing.'
   url: https://github.com/Kohimedia/client-onboarding-checklist
+  version: 1.0.0
+  status: published
+- id: monthly-client-report
+  name: Monthly Client Report
+  category: agency-client-delivery
+  summary: 'Turns a month of retainer work into a short, honest client-facing report: delivered, results,
+    risks, decisions, next month.'
+  url: https://github.com/Kohimedia/monthly-client-report
+  version: 1.0.0
+  status: published
+- id: partner-program-designer
+  name: Partner Program Designer
+  category: agency-client-delivery
+  summary: Designs referral, reseller, affiliate, and alliance partner programs for Malaysian agencies
+    and software firms.
+  url: https://github.com/Kohimedia/partner-program-designer
+  version: 1.0.0
+  status: published
+- id: retainer-pricing-calculator
+  name: Retainer Pricing Calculator
+  category: agency-client-delivery
+  summary: Cost-plus retainer pricing in RM with visible labour, overhead, margin, and scenarios for Malaysian
+    agencies.
+  url: https://github.com/Kohimedia/retainer-pricing-calculator
   version: 1.0.0
   status: published
